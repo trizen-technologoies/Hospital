@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Ellery Hospital | Private hospital in Marylebone, London</title>
+    <meta name="description" content="Ellery is a fictional private hospital in Marylebone, London, created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#13233a" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preload" as="image" href="media/stills/h0-dawn.webp" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#hospital" data-go>Skip the welcome</a>
+
+    <!-- The loader: two panes of frosted glass that slide apart onto the first photo (the same glass entrance). -->
+    <div class="intro" data-intro aria-hidden="true">
+      <div class="intro__pane intro__pane--left" data-pane></div>
+      <div class="intro__pane intro__pane--right" data-pane></div>
+      <div class="intro__content">
+        <svg class="intro__mark" data-intro-mark viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>
+        <p class="intro__word" data-intro-word>Ellery</p>
+        <p class="intro__note mono" data-intro-note>Private hospital · Marylebone · London</p>
+        <span class="intro__bar"><i data-intro-bar></i></span>
+      </div>
+    </div>
+
+    <!-- Ellery's mark: four soft petals around a quiet centre. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 48 48">
+        <path d="M24 4c5 0 8 4 8 9s-3 9-8 11c-5-2-8-6-8-11s3-9 8-9Z" />
+        <path d="M44 24c0 5-4 8-9 8s-9-3-11-8c2-5 6-8 11-8s9 3 9 8Z" />
+        <path d="M24 44c-5 0-8-4-8-9s3-9 8-11c5 2 8 6 8 11s-3 9-8 9Z" />
+        <path d="M4 24c0-5 4-8 9-8s9 3 11 8c-2 5-6 8-11 8s-9-3-9-8Z" />
+      </symbol>
+    </svg>
+
+    <header class="nav" data-nav>
+      <a class="nav__logo" href="#top" data-go aria-label="Ellery Hospital, back to the start">
+        <svg class="nav__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>
+        <span class="nav__word">Ellery</span>
+        <span class="nav__sub mono">Private hospital · Marylebone</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#centres" data-go>Centres</a>
+        <a href="#consultants" data-go>Consultants</a>
+        <a href="#stay" data-go>Your stay</a>
+        <a href="#prices" data-go>Prices</a>
+        <a href="#visit" data-go>Visit</a>
+      </nav>
+      <div class="nav__end">
+        <p class="nav__status mono" data-nav-status></p>
+        <a class="button button--light nav__book" href="#book" data-go data-magnetic><span>Book a consultation</span></a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sheet" data-menu-toggle>
+          <span class="visually-hidden">Open the menu</span><i></i><i></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" data-sheet hidden>
+      <nav class="sheet__links" aria-label="Sections">
+        <a href="#hospital" data-go><span class="mono">01</span>The hospital</a>
+        <a href="#centres" data-go><span class="mono">02</span>Centres</a>
+        <a href="#consultants" data-go><span class="mono">03</span>Consultants</a>
+        <a href="#stay" data-go><span class="mono">04</span>Your stay</a>
+        <a href="#prices" data-go><span class="mono">05</span>Prices</a>
+        <a href="#book" data-go><span class="mono">06</span>Book</a>
+        <a href="#visit" data-go><span class="mono">07</span>Visit</a>
+      </nav>
+      <p class="sheet__foot mono">40 Linden Place, London W1G<br /><a href="tel:+442079460310">020 7946 0310</a> · 24 hours</p>
+    </div>
+
+    <main id="main">
+      <!-- The opening: the scroll walks through the doors at dawn, across the atrium and into a consultation. -->
+      <section class="hero" id="top" data-hero aria-label="Arriving at Ellery">
+        <h1 class="visually-hidden">Ellery Hospital, a private hospital in Marylebone, London</h1>
+        <div class="hero__stage">
+          <div class="hero__depth" data-depth>
+            <div class="hero__drift" data-drift>
+              <img class="hero__scene hero__scene--dawn" data-scene src="media/stills/h0-dawn.webp" alt="" width="1536" height="1024" fetchpriority="high" />
+              <img class="hero__scene hero__scene--atrium" data-scene src="media/stills/h1-atrium.webp" alt="" width="1536" height="1024" />
+              <img class="hero__scene hero__scene--consult" data-scene src="media/stills/h2-consultation.webp" alt="" width="1536" height="1024" />
+              <i class="hero__glow" data-glow aria-hidden="true"></i>
+            </div>
+            <div class="hero__shade" aria-hidden="true"></div>
+            <div class="hero__dim" aria-hidden="true"></div>
+          </div>
+          <div class="hero__copy" data-copy aria-live="polite"></div>
+          <div class="hero__hud">
+            <ol class="hero__steps mono" aria-hidden="true">
+              <li data-step><span>01</span>Arrive</li>
+              <li data-step><span>02</span>Welcome</li>
+              <li data-step><span>03</span>Consult</li>
+            </ol>
+            <span class="hero__track" aria-hidden="true"><i data-progress></i></span>
+            <button class="hero__skip mono" type="button" data-skip-hero>Skip the welcome</button>
+          </div>
+          <p class="hero__cue mono" data-cue aria-hidden="true"><span>Scroll to step inside</span><i></i></p>
+        </div>
+      </section>
+
+      <!-- Everything after the opening: one sheet that rises over its last photo. -->
+      <div class="page" data-page>
+        <!-- 01 The hospital, right now -->
+        <section class="section hospital" id="hospital" aria-labelledby="hospital-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 01</span><span>The hospital</span><span class="folio__count">01 / 07</span></p>
+            <h2 class="title" id="hospital-title" data-rise>A hospital that<br /><em>makes time.</em></h2>
+          </header>
+
+          <div class="hospital__grid">
+            <div class="hospital__text">
+              <p class="deck" data-fade>
+                Ellery is an independent hospital on a quiet square in Marylebone. One hundred and forty consultants, six centres of
+                excellence and seventy-two private rooms, with tests, theatres and intensive care all under one roof. You see a
+                consultant within 48 hours, and the same one sees you through.
+              </p>
+              <dl class="facts" data-fade>
+                <div><dt class="label">Consultants</dt><dd data-count="140">140</dd></div>
+                <div><dt class="label">Private rooms</dt><dd data-count="72">72</dd></div>
+                <div><dt class="label">Seen within</dt><dd>48<small>hrs</small></dd></div>
+                <div><dt class="label">Intensive care</dt><dd>24/7</dd></div>
+              </dl>
+            </div>
+
+            <article class="now" data-now data-fade aria-labelledby="now-title">
+              <header class="now__head">
+                <p class="label"><i class="now__dot" aria-hidden="true"></i><span id="now-title">Right now at Ellery</span></p>
+                <p class="now__clock" data-now-clock aria-label="The time in London">--:--</p>
+              </header>
+              <p class="now__date mono" data-now-date></p>
+              <div class="now__urgent">
+                <div>
+                  <p class="label">Urgent care · walk in, no appointment</p>
+                  <p class="now__wait"><span data-now-wait>—</span><small>min</small></p>
+                  <p class="now__note" data-now-note></p>
+                </div>
+                <p class="now__state mono" data-now-state></p>
+              </div>
+              <div class="now__list">
+                <p class="label">Next consultant appointments</p>
+                <ul data-now-list aria-live="polite"></ul>
+              </div>
+            </article>
+          </div>
+
+          <figure class="hospital__photo">
+            <div class="hospital__frame" data-reveal-media>
+              <img
+                src="media/stills/h1-atrium.webp"
+                srcset="media/stills/h1-atrium-sm.webp 900w, media/stills/h1-atrium.webp 1536w"
+                sizes="100vw"
+                alt="Ellery's sunlit double-height atrium: a curved oak reception desk, a living wall of ferns and sage armchairs"
+                width="1536"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+                data-parallax="7"
+              />
+            </div>
+          </figure>
+          <dl class="know" data-fade aria-label="Good to know">
+            <div><dt>Insured</dt><dd>All major insurers, with your cover checked for you</dd></div>
+            <div><dt>Paying yourself</dt><dd>Fixed prices, agreed before any treatment</dd></div>
+            <div><dt>Referral</dt><dd>No GP referral needed to book</dd></div>
+            <div><dt>Languages</dt><dd>Interpreters in more than 40 languages</dd></div>
+            <div><dt>Getting in</dt><dd>Step-free throughout, valet parking at the door</dd></div>
+          </dl>
+        </section>
+
+        <!-- 02 Centres of excellence -->
+        <section class="section centres" id="centres" aria-labelledby="centres-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">Nº 02</span><span>Centres of excellence</span><span class="folio__count">02 / 07</span></p>
+              <h2 class="title" id="centres-title" data-rise>Six centres.<br /><em>One standard.</em></h2>
+            </div>
+            <p class="deck" data-fade>Each centre has its own consultants, nurses and equipment, and every one shares the same promise: seen quickly, cared for by people who know your name.</p>
+          </header>
+          <div class="centres__body">
+            <ol class="centres__list" data-centre-list></ol>
+            <figure class="centres__media" aria-hidden="false">
+              <div class="centres__frame" data-centre-media></div>
+              <figcaption class="centres__caption" data-centre-caption aria-live="polite"></figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 03 Consultants -->
+        <section class="section consultants" id="consultants" aria-labelledby="consultants-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">Nº 03</span><span>Consultants</span><span class="folio__count">03 / 07</span></p>
+              <h2 class="title" id="consultants-title" data-rise>Meet the people<br /><em>who’ll care for you.</em></h2>
+            </div>
+            <div class="finder" data-fade>
+              <label class="finder__field">
+                <span class="visually-hidden">Search by name, condition or treatment</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="search" placeholder="Search a condition, treatment or name: try “knee”" autocomplete="off" data-doc-search />
+              </label>
+              <p class="finder__count mono" data-doc-count aria-live="polite"></p>
+            </div>
+          </header>
+          <div class="docs" data-doc-grid></div>
+          <p class="docs__none" data-doc-none hidden>
+            Nobody here matches that yet. Call our patient team on <a class="link" href="tel:+442079460310">020 7946 0310</a> and we’ll find the right consultant for you.
+          </p>
+        </section>
+
+        <!-- 04 Your stay -->
+        <section class="section stay" id="stay" aria-labelledby="stay-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">Nº 04</span><span>Your stay</span><span class="folio__count">04 / 07</span></p>
+              <h2 class="title" id="stay-title" data-rise>From first visit<br /><em>to going home.</em></h2>
+            </div>
+            <p class="deck" data-fade>Five steps, one team. Here’s what to expect, from the first appointment to the last check-up.</p>
+          </header>
+          <div class="stay__pin" data-pin>
+            <div class="stay__track" data-track>
+              <article class="stage" data-stage>
+                <div class="stage__media"><img src="media/stills/h2-consultation-sm.webp" srcset="media/stills/h2-consultation-sm.webp 900w, media/stills/h2-consultation.webp 1536w" sizes="(min-width: 1000px) 60vw, 100vw" alt="Mr Osei explains a heart repair to a couple using a white model heart on his desk" width="1536" height="1024" loading="lazy" /></div>
+                <div class="stage__text">
+                  <p class="stage__no mono">01 · First appointment</p>
+                  <h3 class="stage__title">A consultant within 48 hours</h3>
+                  <p>Your consultant listens, examines you and explains what happens next, often with a model on the desk. Bring a partner or a friend; there’s room.</p>
+                </div>
+              </article>
+              <article class="stage" data-stage>
+                <div class="stage__media"><img src="media/stills/c2-neuro-sm.webp" srcset="media/stills/c2-neuro-sm.webp 900w, media/stills/c2-neuro.webp 1536w" sizes="(min-width: 1000px) 60vw, 100vw" alt="A patient smiles up at a radiographer as she is settled onto the MRI scanner" width="1536" height="1024" loading="lazy" /></div>
+                <div class="stage__text">
+                  <p class="stage__no mono">02 · Tests</p>
+                  <h3 class="stage__title">Tests on the same day</h3>
+                  <p>MRI, CT, ultrasound, bloods and heart tests are all on site, so most results come back before you leave, and the rest within 48 hours.</p>
+                </div>
+              </article>
+              <article class="stage" data-stage>
+                <div class="stage__media"><img src="media/stills/c4-ortho-sm.webp" srcset="media/stills/c4-ortho-sm.webp 900w, media/stills/c4-ortho.webp 1536w" sizes="(min-width: 1000px) 60vw, 100vw" alt="A calm operating theatre with a robotic surgical system and a team in sage gowns" width="1536" height="1024" loading="lazy" /></div>
+                <div class="stage__text">
+                  <p class="stage__no mono">03 · Treatment</p>
+                  <h3 class="stage__title">Treated by the team you met</h3>
+                  <p>The consultant you saw carries out your treatment, with robotic theatres, catheter labs and intensive care on hand if you need them.</p>
+                </div>
+              </article>
+              <article class="stage" data-stage>
+                <div class="stage__media"><img src="media/stills/h3-room-sm.webp" srcset="media/stills/h3-room-sm.webp 900w, media/stills/h3-room.webp 1536w" sizes="(min-width: 1000px) 60vw, 100vw" alt="A woman sits up in bed in a bright private room, laughing with her daughter, with London's rooftops outside" width="1536" height="1024" loading="lazy" /></div>
+                <div class="stage__text">
+                  <p class="stage__no mono">04 · Your room</p>
+                  <h3 class="stage__title">A room of your own</h3>
+                  <p>Every room is private, with a city or garden view, a bed for someone to stay, and a menu written by our own chefs.</p>
+                </div>
+              </article>
+              <article class="stage" data-stage>
+                <div class="stage__media"><img src="media/stills/c3-cancer-sm.webp" srcset="media/stills/c3-cancer-sm.webp 900w, media/stills/c3-cancer.webp 1536w" sizes="(min-width: 1000px) 60vw, 100vw" alt="A nurse checks a patient's infusion as she reads in a recliner beside the garden windows" width="1536" height="1024" loading="lazy" /></div>
+                <div class="stage__text">
+                  <p class="stage__no mono">05 · Afterwards</p>
+                  <h3 class="stage__title">Care that carries on</h3>
+                  <p>Follow-ups by video, a 24-hour line to your ward, and physiotherapy and specialist nurses for as long as you need them.</p>
+                </div>
+              </article>
+            </div>
+            <div class="stay__hud" aria-hidden="true">
+              <p class="mono"><b data-journey-count>01</b> / 05</p>
+              <span class="stay__bar"><i data-journey-bar></i></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05 Prices -->
+        <section class="section prices" id="prices" aria-labelledby="prices-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">Nº 05</span><span>Prices</span><span class="folio__count">05 / 07</span></p>
+              <h2 class="title" id="prices-title" data-rise>Fixed prices.<br /><em>No surprises.</em></h2>
+            </div>
+            <p class="deck" data-fade>Paying yourself? Every package is one price, agreed before treatment, covering your consultant, your stay and your aftercare. Insured? We check your cover and arrange authorisation with your insurer for you.</p>
+          </header>
+          <div class="prices__body">
+            <ul class="price-list" data-price-list role="radiogroup" aria-label="Packages and prices" data-fade></ul>
+            <aside class="price-card" data-price-card data-fade aria-live="polite">
+              <p class="label">Fixed price</p>
+              <h3 class="price-card__name" data-price-name></h3>
+              <p class="price-card__meta mono" data-price-meta></p>
+              <p class="price-card__figure odo" data-price-figure></p>
+              <p class="price-card__monthly" data-price-monthly></p>
+              <p class="price-card__line" data-price-line></p>
+              <ul class="price-card__includes" data-price-includes></ul>
+              <button type="button" class="button button--navy price-card__book" data-price-book data-magnetic><span>Book a first appointment</span></button>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Patients -->
+        <section class="section patients" aria-labelledby="patients-title">
+          <div class="patients__score" data-fade>
+            <p class="patients__rating" data-count="4.9">4.9</p>
+            <p class="patients__stars" aria-label="Five stars">★★★★★</p>
+            <p class="mono" id="patients-title">From 2,186 patient reviews</p>
+          </div>
+          <blockquote class="quote" data-fade>
+            <p>“I saw Mr Osei two days after my GP heard a murmur. He showed me on a model exactly what he would repair. Six weeks later I was back on my bike.”</p>
+            <footer class="mono"><strong>Peter W.</strong> Heart valve repair</footer>
+          </blockquote>
+          <blockquote class="quote" data-fade>
+            <p>“Scan in the morning, results by lunch. After months of worrying, Dr Mehra gave me answers in a single day.”</p>
+            <footer class="mono"><strong>Sophie L.</strong> Brain &amp; spine</footer>
+          </blockquote>
+          <blockquote class="quote" data-fade>
+            <p>“Grace delivered both our children. The suite felt like a hotel, but it was the midwives who made it.”</p>
+            <footer class="mono"><strong>Amara O.</strong> Mother &amp; baby</footer>
+          </blockquote>
+        </section>
+
+        <!-- 06 Book -->
+        <section class="section book" id="book" aria-labelledby="book-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">Nº 06</span><span>Book</span><span class="folio__count">06 / 07</span></p>
+              <h2 class="title" id="book-title" data-rise>Book a<br /><em>consultation.</em></h2>
+            </div>
+            <p class="deck" data-fade>Two minutes, start to finish, with no referral needed. We confirm by text straight away, check your insurance for you and remind you the day before.</p>
+          </header>
+
+          <div class="book__body" data-book-body>
+            <div class="wizard" data-wizard data-fade>
+              <div class="wizard__tabs" role="tablist" aria-label="Booking steps">
+                <button type="button" role="tab" data-tab aria-selected="true"><span class="mono">01</span>Care</button>
+                <button type="button" role="tab" data-tab><span class="mono">02</span>Consultant</button>
+                <button type="button" role="tab" data-tab><span class="mono">03</span>When</button>
+                <button type="button" role="tab" data-tab><span class="mono">04</span>You</button>
+                <i class="wizard__progress" aria-hidden="true"><b data-progress-bar></b></i>
+              </div>
+              <form class="wizard__form" data-book-form novalidate>
+                <fieldset class="wizard__step" data-step>
+                  <legend class="wizard__legend">What can we help with?</legend>
+                  <div class="options options--centres" data-centres role="radiogroup" aria-label="Centre"></div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">Who, and how?</legend>
+                  <div class="options options--docs" data-docs role="radiogroup" aria-label="Consultant"></div>
+                  <p class="wizard__sub label">How would you like to be seen?</p>
+                  <div class="segmented" data-visits role="radiogroup" aria-label="Appointment type">
+                    <button type="button" role="radio" data-visit="person" aria-checked="true"><strong>In person</strong><em>40 Linden Place, Marylebone</em></button>
+                    <button type="button" role="radio" data-visit="video" aria-checked="false"><strong>Video call</strong><em>From home, on any device</em></button>
+                  </div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">When suits you?</legend>
+                  <div class="days" data-days role="radiogroup" aria-label="Day"></div>
+                  <div class="times" data-times role="radiogroup" aria-label="Time"></div>
+                </fieldset>
+                <fieldset class="wizard__step" data-step hidden>
+                  <legend class="wizard__legend">A few details</legend>
+                  <div class="segmented" data-payings role="radiogroup" aria-label="How you’re paying">
+                    <button type="button" role="radio" data-paying="insured" aria-checked="true"><strong>Health insurance</strong><em>We check your cover for you</em></button>
+                    <button type="button" role="radio" data-paying="self" aria-checked="false"><strong>Paying myself</strong><em>A fixed fee, paid on the day</em></button>
+                  </div>
+                  <div class="fields">
+                    <label class="field" data-insured-only><span>Insurer</span><input name="insurer" autocomplete="off" placeholder="Your insurer" /></label>
+                    <label class="field" data-insured-only><span>Membership number <em>optional</em></span><input name="member" autocomplete="off" placeholder="If it’s to hand" /></label>
+                    <label class="field"><span>Full name</span><input name="name" autocomplete="name" placeholder="Sarah Thompson" /></label>
+                    <label class="field"><span>Mobile</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07700 900123" /></label>
+                    <label class="field field--wide"><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" /></label>
+                  </div>
+                  <label class="toggle">
+                    <input type="checkbox" name="questionnaire" checked />
+                    <span class="toggle__track" aria-hidden="true"><i></i></span>
+                    <span class="toggle__text">Email me the health questionnaire now <em>Five minutes, so your consultant is ready for you</em></span>
+                  </label>
+                </fieldset>
+                <p class="wizard__error" data-book-error role="alert"></p>
+                <div class="wizard__foot">
+                  <button type="button" class="link wizard__back" data-back hidden>Back</button>
+                  <p class="wizard__count mono" data-step-count>Step 1 of 4</p>
+                  <button type="submit" class="button button--navy" data-next data-magnetic><span>Continue</span></button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="ticket" aria-label="Your appointment" data-fade>
+              <p class="label">Your appointment</p>
+              <p class="ticket__brand"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>Ellery</p>
+              <dl class="ticket__rows">
+                <div><dt>Care</dt><dd data-ticket="centre"></dd></div>
+                <div><dt>Consultant</dt><dd data-ticket="consultant"></dd></div>
+                <div><dt>Visit</dt><dd data-ticket="visit"></dd></div>
+                <div><dt>When</dt><dd data-ticket="when"></dd></div>
+                <div><dt>Paying</dt><dd data-ticket="paying"></dd></div>
+              </dl>
+              <p class="ticket__total"><span data-ticket="total-label">First appointment</span><strong data-ticket="total"></strong></p>
+              <p class="ticket__note">Free to change or cancel up to 24 hours before. No referral needed.</p>
+            </aside>
+
+            <div class="booked" data-booked hidden>
+              <div class="booked__text">
+                <p class="label" data-booked-rise>Appointment confirmed</p>
+                <h3 class="booked__title" tabindex="-1" data-booked-rise>You’re booked, <em data-booked-name></em>.</h3>
+                <p class="booked__when" data-booked-when data-booked-rise></p>
+                <p class="booked__next" data-booked-rise>
+                  That text went out the moment you pressed confirm. Now see the same booking from the other side: what our patient services
+                  team sees, and everything that happens next without anyone picking up a phone.
+                </p>
+                <div class="booked__actions" data-booked-rise>
+                  <a class="button button--navy" href="owner.html" data-magnetic><span>See what patient services sees</span></a>
+                  <a class="link" data-ics href="#" download="ellery-appointment.ics">Add to my calendar</a>
+                  <button class="link" type="button" data-book-again>Change the booking</button>
+                </div>
+                <p class="booked__note mono" data-booked-rise>A demonstration. No appointment was made and no text was sent.</p>
+              </div>
+              <div class="phone" aria-hidden="true">
+                <div class="phone__screen">
+                  <p class="phone__time" data-phone-time>09:41</p>
+                  <p class="phone__avatar"><svg viewBox="0 0 48 48"><use href="#mark" /></svg></p>
+                  <p class="phone__from">Ellery Hospital</p>
+                  <p class="phone__label">Text message · now</p>
+                  <div class="phone__thread">
+                    <div class="bubble bubble--typing" data-typing><i></i><i></i><i></i></div>
+                    <p class="bubble" data-sms hidden></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 Visit -->
+        <section class="section visit" id="visit" aria-labelledby="visit-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">Nº 07</span><span>Visit</span><span class="folio__count">07 / 07</span></p>
+            <h2 class="title" id="visit-title" data-rise>On a quiet square<br /><em>in Marylebone.</em></h2>
+          </header>
+          <div class="visit__body">
+            <div class="visit__text" data-fade>
+              <dl class="visit__status">
+                <div><dt class="label">Urgent care</dt><dd class="mono" data-urgent-status></dd></div>
+                <div><dt class="label">Clinics</dt><dd class="mono" data-clinic-status></dd></div>
+              </dl>
+              <address>40 Linden Place<br />Marylebone<br />London W1G</address>
+              <p class="visit__phone"><a href="tel:+442079460310">020 7946 0310</a><span class="mono">Answered 24 hours a day</span></p>
+              <p><a class="button button--ghost" href="https://www.google.com/maps" target="_blank" rel="noopener" data-magnetic><span>Get directions</span></a></p>
+              <table class="visit__hours" data-hours><tbody></tbody></table>
+              <ul class="visit__ways">
+                <li><strong>Tube</strong>Oxford Circus, 6 minutes’ walk. Bond Street and Regent’s Park, 8 minutes.</li>
+                <li><strong>Car</strong>Valet parking at the front door. Linden Place is inside the Congestion Charge zone.</li>
+                <li><strong>Bus</strong>Routes along Oxford Street and Portland Place, 3 minutes away.</li>
+              </ul>
+            </div>
+            <div class="visit__map" data-map data-fade>
+              <!-- The live map draws over this once it has loaded; this stays if it can't. -->
+              <svg class="map" viewBox="0 0 600 520" aria-hidden="true">
+                <rect width="600" height="520" class="map__ground" />
+                <g class="map__blocks">
+                  <rect x="30" y="40" width="150" height="110" rx="4" /><rect x="210" y="40" width="130" height="110" rx="4" />
+                  <rect x="370" y="40" width="200" height="110" rx="4" /><rect x="30" y="180" width="150" height="130" rx="4" />
+                  <rect x="370" y="180" width="200" height="130" rx="4" /><rect x="30" y="340" width="150" height="150" rx="4" />
+                  <rect x="210" y="340" width="130" height="150" rx="4" /><rect x="370" y="340" width="200" height="150" rx="4" />
+                </g>
+                <rect x="210" y="180" width="130" height="130" rx="6" class="map__square" />
+                <path class="map__road" d="M195 0V520M355 0V520M0 165H600M0 325H600" />
+                <path class="map__route" d="M520 520V325H355V250H340" />
+                <text class="map__label" x="275" y="250" text-anchor="middle">CAVENDISH SQ</text>
+                <text class="map__street" x="203" y="120" transform="rotate(-90 203 120)">HARLEY ST</text>
+                <text class="map__street" x="420" y="318">LINDEN PLACE</text>
+                <text class="map__street" x="430" y="505">TO OXFORD CIRCUS</text>
+                <g class="map__pin" transform="translate(340 250)"><circle r="30" class="map__pulse" /><circle r="9" /></g>
+                <text class="map__name" x="362" y="236">ELLERY</text>
+              </svg>
+              <div class="visit__live" data-map-live role="region" aria-label="Map showing Ellery Hospital in Marylebone, near Cavendish Square"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- The close: Trizen's invitation -->
+        <section class="close" id="trizen" aria-label="Built by Trizen">
+          <div class="close__media" aria-hidden="true">
+            <img src="media/stills/h4-dusk.webp" srcset="media/stills/h4-dusk-sm.webp 900w, media/stills/h4-dusk.webp 1536w" sizes="100vw" alt="" width="1536" height="1024" loading="lazy" data-parallax="8" />
+          </div>
+          <div class="close__content">
+            <p class="close__line" data-rise>Here when<br /><em>you need us.</em></p>
+            <div class="close__invite">
+              <p class="close__mark" data-fade><span>TRIZEN</span><span class="mono" data-for-line>A concept by Trizen Technologies</span></p>
+              <h2 class="close__title" data-rise>Imagine this<br />for <em data-for-name>your hospital</em>.</h2>
+              <p class="close__body" data-fade>
+                The website, the two-minute booking, the live waiting times, and the patient services side that confirms, checks cover and
+                reminds on its own.
+              </p>
+              <div class="close__actions" data-fade>
+                <a class="button button--light" href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener" data-magnetic><span>Built by Trizen</span></a>
+                <a class="link link--light" href="owner.html">See the patient services side</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__top">
+            <p class="footer__line">Care,<br /><em>unhurried.</em></p>
+            <nav class="footer__links" aria-label="Footer">
+              <div>
+                <p class="label">Centres</p>
+                <a href="centre.html?c=heart">Heart</a>
+                <a href="centre.html?c=neuro">Brain &amp; spine</a>
+                <a href="centre.html?c=cancer">Cancer care</a>
+                <a href="centre.html?c=ortho">Bones &amp; joints</a>
+                <a href="centre.html?c=maternity">Mother &amp; baby</a>
+                <a href="centre.html?c=critical">Critical care &amp; transplant</a>
+              </div>
+              <div>
+                <p class="label">Ellery</p>
+                <a href="#consultants" data-go>Consultants</a>
+                <a href="#stay" data-go>Your stay</a>
+                <a href="#prices" data-go>Prices</a>
+                <a href="#book" data-go>Book a consultation</a>
+              </div>
+              <div>
+                <p class="label">Visit</p>
+                <span>40 Linden Place</span>
+                <span>Marylebone, London W1G</span>
+                <a href="tel:+442079460310">020 7946 0310</a>
+                <span>Urgent care 8am – 10pm daily</span>
+              </div>
+              <div>
+                <p class="label">Trizen</p>
+                <a href="https://trizentechnologies.com" target="_blank" rel="noopener">Built by Trizen</a>
+                <a href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener">Contact</a>
+                <a href="owner.html">Patient services side</a>
+              </div>
+            </nav>
+          </div>
+          <p class="footer__word" data-footer-word aria-hidden="true">Ellery</p>
+          <div class="footer__bottom mono">
+            <span>&copy; 2026 Ellery Hospital</span>
+            <span>A fictional hospital, created as a concept by Trizen Technologies. In an emergency, call 999.</span>
+            <a href="#top" data-go>Back to the start</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- A consultant's profile, opened from their card. -->
+    <div class="drawer" data-drawer hidden role="dialog" aria-modal="true" aria-labelledby="profile-title">
+      <div class="drawer__panel" data-drawer-panel>
+        <button type="button" class="round drawer__close" data-drawer-close aria-label="Close the profile">✕</button>
+        <div class="profile" data-drawer-body></div>
+      </div>
+    </div>
+
+    <div class="cursor" data-cursor-ring aria-hidden="true"><span></span></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

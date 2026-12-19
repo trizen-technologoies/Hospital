@@ -1,0 +1,609 @@
+/* ---------------------------------------------------------------
+   Ellery. Colours and type live here; change these to re-brand.
+   Shared by the website, the centre pages and the patient services side.
+   --------------------------------------------------------------- */
+:root {
+  /* The palette is the photos': warm-white walls, pale oak, matte stone, muted sage and deep navy. */
+  --paper: #f7f4ee;
+  --paper-deep: #efe9df;
+  --stone: #e6dfd3;
+  --white: #fffdf9;
+  --navy: #13233a;
+  --navy-deep: #0b1626;
+  --navy-soft: #24364f;
+  --sage: #8ba48c;
+  --sage-deep: #56735d;
+  --sage-pale: #dde6da;
+  --oak: #c9a777;
+  --oak-deep: #a07f4f;
+  --ink: #15212f;
+  --muted: rgba(21, 33, 47, 0.66);
+  --faint: rgba(21, 33, 47, 0.46);
+  --line: rgba(21, 33, 47, 0.12);
+  --line-strong: rgba(21, 33, 47, 0.24);
+  --on-dark: #f7f4ee;
+  --on-dark-muted: rgba(247, 244, 238, 0.7);
+  --on-dark-faint: rgba(247, 244, 238, 0.46);
+  --on-dark-line: rgba(247, 244, 238, 0.16);
+  --good: #3f8a5a;
+  --good-light: #9fd4ae;
+  --warn: #b7791f;
+  --bad: #b5473a;
+
+  /* Three voices: a soft, warm serif for headlines, a clear sans for reading, and a mono for
+     labels, times and prices. */
+  --serif: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Figtree Variable', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'DM Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  --size-cover: clamp(72px, 13vw, 240px); /* the opening's first line */
+  --size-hero: clamp(46px, 6.6vw, 124px); /* lines over the opening */
+  --size-title: clamp(50px, 7.4vw, 140px); /* section titles */
+  --size-deck: clamp(18px, 1.4vw, 22px);
+
+  --gutter: clamp(18px, 4vw, 64px);
+  --radius: 22px;
+  --radius-small: 14px;
+  --shadow: 0 30px 80px -30px rgba(19, 35, 58, 0.28);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+  overflow-x: clip;
+}
+
+html.is-locked {
+  overflow: hidden;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* A very fine grain over everything, so the flat colours sit with the photos. */
+body::after {
+  content: '';
+  position: fixed;
+  inset: -50%;
+  z-index: 90;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.12 0 0 0 0 0.16 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+  animation: grain 0.9s steps(5) infinite;
+}
+
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -4%); }
+  60% { transform: translate(-4%, -1%); }
+  80% { transform: translate(3%, 3%); }
+}
+
+img,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+::selection {
+  background: var(--sage);
+  color: var(--white);
+}
+
+:focus-visible {
+  outline: 2px solid var(--sage-deep);
+  outline-offset: 3px;
+}
+
+/* Anything marked hidden stays hidden, whatever display its own rules give it. */
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip {
+  position: fixed;
+  left: 12px;
+  top: 12px;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--on-dark);
+  font-weight: 600;
+  transform: translateY(-160%);
+  transition: transform 0.3s var(--ease);
+}
+
+.skip:focus-visible {
+  transform: none;
+}
+
+/* ---------- Type ---------- */
+
+.mono {
+  font-family: var(--mono);
+  font-weight: 400;
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+/* Headlines: the soft serif, a little loose at the start of the line. */
+.title,
+.hero__title,
+.close__line,
+.close__title,
+.footer__line,
+.booked__title,
+.centre-hero__title {
+  font-family: var(--serif);
+  font-weight: 360;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0, 'opsz' 144;
+  letter-spacing: -0.025em;
+}
+
+/* The italic that warms a headline, in sage. */
+.title em,
+.hero__title em,
+.close__line em,
+.close__title em,
+.footer__line em,
+.booked__title em,
+.centre-hero__title em {
+  font-style: italic;
+  font-weight: 300;
+  font-variation-settings: 'SOFT' 100, 'WONK' 1, 'opsz' 144;
+  color: var(--sage-deep);
+  padding-right: 0.04em;
+}
+
+/* ---------- Buttons and links ---------- */
+
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  min-height: 50px;
+  padding: 0 1.7em;
+  border-radius: 999px;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 620;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition: color 0.5s var(--ease), border-color 0.5s var(--ease);
+}
+
+.button span {
+  position: relative;
+  z-index: 1;
+}
+
+/* A fill that rises from below on hover. */
+.button::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  z-index: 0;
+  border-radius: inherit;
+  transform: translateY(102%);
+  transition: transform 0.6s var(--ease);
+}
+
+.button:hover::before {
+  transform: none;
+}
+
+.button--navy {
+  background: var(--navy);
+  color: var(--on-dark);
+}
+
+.button--navy::before {
+  background: var(--sage-deep);
+}
+
+.button--light {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.button--light::before {
+  background: var(--sage-pale);
+}
+
+.button--sage {
+  background: var(--sage-deep);
+  color: var(--white);
+}
+
+.button--sage::before {
+  background: var(--navy);
+}
+
+.button--ghost {
+  border: 1px solid var(--line-strong);
+  color: var(--navy);
+}
+
+.button--ghost::before {
+  background: var(--navy);
+}
+
+.button--ghost:hover {
+  color: var(--on-dark);
+}
+
+.link {
+  position: relative;
+  display: inline-block;
+  padding: 6px 0;
+  font-size: 14px;
+  font-weight: 620;
+  letter-spacing: 0.02em;
+  color: var(--navy);
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  transition: background-size 0.6s var(--ease);
+}
+
+.link:hover {
+  background-size: 0 1px;
+  background-position: 100% 100%;
+}
+
+.link--light {
+  color: var(--on-dark);
+}
+
+.round {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-size: 16px;
+  color: var(--navy);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.round:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--on-dark);
+}
+
+/* ---------- Pills, chips, fields and switches ---------- */
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.pill::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--navy);
+  transition: background 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.chip strong {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.chip:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--on-dark);
+}
+
+.chip:hover strong {
+  color: var(--on-dark-muted);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field > span {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.field em {
+  font-style: normal;
+  opacity: 0.7;
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.field input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0 10px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line-strong);
+  border-radius: 0;
+  font-size: 19px;
+  outline: none;
+  transition: border-color 0.4s var(--ease);
+}
+
+.field input::placeholder {
+  color: rgba(21, 33, 47, 0.3);
+}
+
+.field input:focus {
+  border-color: var(--sage-deep);
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.toggle input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.toggle__track {
+  position: relative;
+  flex: none;
+  width: 46px;
+  height: 26px;
+  border-radius: 999px;
+  background: rgba(21, 33, 47, 0.14);
+  transition: background 0.4s var(--ease);
+}
+
+.toggle__track i {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  transition: transform 0.5s var(--ease);
+}
+
+.toggle input:checked + .toggle__track {
+  background: var(--sage-deep);
+}
+
+.toggle input:checked + .toggle__track i {
+  transform: translateX(20px);
+}
+
+.toggle input:focus-visible + .toggle__track {
+  outline: 2px solid var(--sage-deep);
+  outline-offset: 3px;
+}
+
+.toggle__text em {
+  display: block;
+  font-style: normal;
+  font-size: 13px;
+  color: var(--faint);
+}
+
+/* ---------- The pointer ring (mouse only) ---------- */
+
+.cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 150;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.cursor::before {
+  content: '';
+  position: absolute;
+  left: -9px;
+  top: -9px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--sage-deep);
+  border-radius: 50%;
+  opacity: 0;
+  transition: transform 0.5s var(--ease), opacity 0.3s, background 0.4s var(--ease), border-color 0.4s;
+}
+
+.cursor span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+  white-space: nowrap;
+  opacity: 0;
+  transition: transform 0.5s var(--ease), opacity 0.3s;
+}
+
+.cursor.is-on::before {
+  opacity: 1;
+}
+
+.cursor.is-active::before {
+  transform: scale(2.2);
+  background: rgba(86, 115, 93, 0.12);
+}
+
+.cursor.is-label::before {
+  transform: scale(5);
+  background: var(--sage-deep);
+  border-color: var(--sage-deep);
+}
+
+.cursor.is-label span {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.cursor.is-down::before {
+  transform: scale(0.8);
+}
+
+.cursor.is-label.is-down::before {
+  transform: scale(4.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    animation: none;
+  }
+}

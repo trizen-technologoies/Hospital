@@ -1,0 +1,442 @@
+/* ---------------------------------------------------------------
+   A centre's own page. Shares the nav, sections and footer with site.css.
+   --------------------------------------------------------------- */
+
+.centre-hero {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  align-items: end;
+  overflow: hidden;
+  background: var(--navy-deep);
+  color: var(--on-dark);
+}
+
+.centre-hero__media {
+  position: absolute;
+  inset: 0;
+}
+
+.centre-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.centre-hero__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 22, 38, 0.5) 0%, rgba(11, 22, 38, 0) 26%),
+    linear-gradient(90deg, rgba(11, 22, 38, 0.45) 0%, rgba(11, 22, 38, 0) 60%),
+    linear-gradient(0deg, rgba(11, 22, 38, 0.85) 0%, rgba(11, 22, 38, 0.4) 42%, rgba(11, 22, 38, 0) 70%);
+}
+
+.centre-hero__content {
+  position: relative;
+  display: grid;
+  justify-items: start;
+  gap: 20px;
+  padding: 150px var(--gutter) clamp(70px, 11vh, 120px);
+  text-shadow: 0 2px 24px rgba(11, 22, 38, 0.35);
+}
+
+.centre-hero__crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--on-dark-muted);
+}
+
+.centre-hero__crumbs a:hover {
+  color: var(--on-dark);
+}
+
+.centre-hero__kicker {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--on-dark-muted);
+}
+
+.centre-hero__title {
+  font-size: clamp(56px, 8.6vw, 160px);
+  line-height: 0.94;
+  text-wrap: balance;
+}
+
+.centre-hero__title em {
+  color: #d9e7d5;
+}
+
+.centre-hero__line {
+  max-width: 32em;
+  font-size: var(--size-deck);
+  color: var(--on-dark-muted);
+}
+
+.centre-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 8px;
+}
+
+/* The page rises a little over the photo. */
+.centre-body {
+  position: relative;
+  z-index: 1;
+  margin-top: -32px;
+  background: var(--paper);
+  border-radius: 32px 32px 0 0;
+}
+
+/* ---------- About ---------- */
+
+.centre-about .head {
+  margin-bottom: 40px;
+}
+
+.centre-about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 110px);
+  align-items: start;
+}
+
+.centre-about__intro {
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.6vw, 42px);
+  font-weight: 340;
+  font-variation-settings: 'SOFT' 100, 'opsz' 72;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--navy);
+  text-wrap: pretty;
+}
+
+.centre-facts {
+  display: grid;
+  gap: 0;
+}
+
+.centre-facts div {
+  display: grid;
+  gap: 4px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.centre-facts dt {
+  order: 2;
+  color: var(--muted);
+}
+
+.centre-facts dd {
+  font-family: var(--serif);
+  font-size: clamp(40px, 3.8vw, 62px);
+  font-weight: 320;
+  font-variation-settings: 'SOFT' 100, 'opsz' 144;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--sage-deep);
+}
+
+/* ---------- What we treat ---------- */
+
+.care-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(30px, 5vw, 90px);
+}
+
+.care-lists .label {
+  margin-bottom: 16px;
+  color: var(--sage-deep);
+}
+
+.care-list li {
+  display: grid;
+  gap: 4px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.care-list strong {
+  font-family: var(--serif);
+  font-size: clamp(22px, 1.8vw, 28px);
+  font-weight: 380;
+  font-variation-settings: 'SOFT' 100, 'opsz' 72;
+  line-height: 1.2;
+  color: var(--navy);
+}
+
+.care-list span {
+  color: var(--muted);
+}
+
+/* ---------- The lead consultant ---------- */
+
+.lead {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(30px, 5vw, 90px);
+  align-items: center;
+  padding: clamp(24px, 3vw, 44px);
+  border-radius: 32px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.lead__photo {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--stone);
+}
+
+.lead__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.lead__text {
+  display: grid;
+  gap: 16px;
+}
+
+.lead__name {
+  font-family: var(--serif);
+  font-size: clamp(40px, 4.4vw, 76px);
+  font-weight: 340;
+  font-variation-settings: 'SOFT' 100, 'opsz' 144;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+}
+
+.lead__name .line {
+  padding-bottom: 0.08em;
+}
+
+.lead__role {
+  font-weight: 560;
+  color: var(--sage-deep);
+}
+
+.lead__line {
+  font-family: var(--serif);
+  font-size: clamp(20px, 1.6vw, 25px);
+  font-style: italic;
+  font-variation-settings: 'SOFT' 100, 'opsz' 36;
+  line-height: 1.4;
+  color: var(--navy);
+}
+
+.lead__bio {
+  color: var(--muted);
+}
+
+.lead__slots {
+  display: grid;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.lead__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 26px;
+  margin-top: 8px;
+}
+
+/* ---------- Prices ---------- */
+
+.packages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.package {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 28px;
+  border-radius: 24px;
+  background: var(--white);
+  box-shadow: 0 20px 50px -30px rgba(19, 35, 58, 0.3);
+}
+
+.package__name {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 380;
+  font-variation-settings: 'SOFT' 100, 'opsz' 72;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+.package__price {
+  margin-top: 8px;
+  font-family: var(--serif);
+  font-size: clamp(46px, 4vw, 64px);
+  font-weight: 320;
+  font-variation-settings: 'SOFT' 100, 'opsz' 144;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+
+.package__monthly {
+  font-size: 14px;
+  color: var(--sage-deep);
+}
+
+.package .price-card__includes {
+  margin: 8px 0;
+}
+
+.package .link {
+  justify-self: start;
+}
+
+/* ---------- How it works ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 48px);
+}
+
+.steps li {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.steps__no {
+  font-size: 12px;
+  color: var(--sage-deep);
+}
+
+.steps h3 {
+  font-family: var(--serif);
+  font-size: clamp(26px, 2.2vw, 34px);
+  font-weight: 360;
+  font-variation-settings: 'SOFT' 100, 'opsz' 96;
+  line-height: 1.1;
+  color: var(--navy);
+}
+
+.steps p {
+  color: var(--muted);
+}
+
+/* ---------- The other centres ---------- */
+
+.others {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.other {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
+.other__media {
+  display: block;
+  aspect-ratio: 4 / 3;
+  margin-bottom: 10px;
+  border-radius: var(--radius-small);
+  overflow: hidden;
+  background: var(--stone);
+}
+
+.other__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+.other:hover .other__media img {
+  transform: scale(1.06);
+}
+
+.other__name {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 380;
+  font-variation-settings: 'SOFT' 100, 'opsz' 48;
+  line-height: 1.15;
+  color: var(--navy);
+  transition: color 0.4s var(--ease);
+}
+
+.other:hover .other__name {
+  color: var(--sage-deep);
+}
+
+.other__kicker {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- Book ---------- */
+
+.centre-cta {
+  display: grid;
+  justify-items: center;
+  gap: 26px;
+  padding: clamp(100px, 13vw, 190px) var(--gutter);
+  text-align: center;
+}
+
+.centre-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+/* ---------- Smaller screens ---------- */
+
+@media (max-width: 999px) {
+  .centre-about__grid,
+  .care-lists,
+  .lead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lead__photo {
+    aspect-ratio: 4 / 3;
+  }
+
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .others {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 599px) {
+  .others {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

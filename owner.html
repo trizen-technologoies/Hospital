@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Ellery | Patient services</title>
+    <meta name="description" content="The patient services side of Ellery, a fictional private hospital created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#13233a" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+  <body class="owner">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 48 48">
+        <path d="M24 4c5 0 8 4 8 9s-3 9-8 11c-5-2-8-6-8-11s3-9 8-9Z" />
+        <path d="M44 24c0 5-4 8-9 8s-9-3-11-8c2-5 6-8 11-8s9 3 9 8Z" />
+        <path d="M24 44c-5 0-8-4-8-9s3-9 8-11c5 2 8 6 8 11s-3 9-8 9Z" />
+        <path d="M4 24c0-5 4-8 9-8s9 3 11 8c-2 5-6 8-11 8s-9-3-9-8Z" />
+      </symbol>
+    </svg>
+
+    <div class="login" data-login>
+      <img class="login__photo" src="media/stills/h1-atrium.webp" alt="" />
+      <div class="login__card">
+        <p class="login__mark"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>Ellery</p>
+        <p class="label">Patient services</p>
+        <h1 class="login__title">Good <span data-part-of-day>morning</span>, Amira.</h1>
+        <form class="login__form" data-login-form>
+          <label class="field">
+            <span>Staff PIN</span>
+            <input type="password" value="4410" inputmode="numeric" autocomplete="off" aria-describedby="pin-note" />
+          </label>
+          <button class="button button--navy" type="submit"><span>Open patient services</span></button>
+        </form>
+        <p class="login__note" id="pin-note">A demonstration: the PIN is filled in for you.</p>
+      </div>
+    </div>
+
+    <div class="app" data-app hidden>
+      <aside class="side">
+        <a class="side__logo" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>Ellery</a>
+        <p class="side__for label" data-for-line>Patient services · Marylebone</p>
+        <nav class="side__nav" aria-label="Patient services">
+          <button type="button" data-view="requests" aria-current="page">Requests <span data-count></span></button>
+          <button type="button" data-view="clinics">Clinic lists</button>
+        </nav>
+        <div class="side__auto">
+          <p class="label">Running on its own</p>
+          <ul>
+            <li>Confirmation texts and emails</li>
+            <li>Insurance cover checks</li>
+            <li>Health questionnaires</li>
+            <li>Reminders the day before</li>
+            <li>Calls answered out of hours</li>
+            <li>Follow-up appointments offered</li>
+          </ul>
+        </div>
+        <a class="side__back link" href="index.html#book">Back to the website</a>
+      </aside>
+
+      <main class="main">
+        <header class="top">
+          <div>
+            <p class="label" data-today></p>
+            <h1 class="top__title">Good <span data-part-of-day>morning</span>, Amira.</h1>
+          </div>
+          <p class="top__demo">A demonstration by Trizen Technologies. Your booking lives only in this browser.</p>
+        </header>
+
+        <section class="stats" aria-label="Today">
+          <div class="stat">
+            <p class="label">Requests today</p>
+            <p class="stat__value" data-stat="today">31</p>
+            <p class="stat__note">Website, phone, GPs and insurers</p>
+          </div>
+          <div class="stat">
+            <p class="label">Booked without a call</p>
+            <p class="stat__value">84%</p>
+            <p class="stat__note">No one on the phones needed</p>
+          </div>
+          <div class="stat">
+            <p class="label">Time to confirm</p>
+            <p class="stat__value">38<small>sec</small></p>
+            <p class="stat__note">From booking to text</p>
+          </div>
+          <div class="stat">
+            <p class="label">Cover checks</p>
+            <p class="stat__value" data-stat="cover">12</p>
+            <p class="stat__note">Sent to insurers today</p>
+          </div>
+          <div class="stat">
+            <p class="label">Missed appointments</p>
+            <p class="stat__value">1.2%</p>
+            <p class="stat__note">Since reminders went on</p>
+          </div>
+        </section>
+
+        <section class="view" data-panel="requests" aria-labelledby="requests-title">
+          <header class="view__head">
+            <h2 id="requests-title">Requests</h2>
+            <p>Everyone who booked or got in touch this week, wherever they came from. Each one answered, checked and confirmed without anyone picking up a phone.</p>
+          </header>
+          <p class="example" data-example hidden>
+            This is an example booking. <a class="link" href="index.html#book">Book on the website</a> and yours appears here instead.
+          </p>
+          <div class="table-wrap">
+            <table class="requests">
+              <thead>
+                <tr>
+                  <th scope="col">Patient</th>
+                  <th scope="col">Care</th>
+                  <th scope="col">When</th>
+                  <th scope="col">Paying</th>
+                  <th scope="col">Came from</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">What happens next</th>
+                </tr>
+              </thead>
+              <tbody data-requests></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="view" data-panel="clinics" aria-labelledby="clinics-title" hidden>
+          <header class="view__head">
+            <h2 id="clinics-title">Clinic lists</h2>
+            <p>Each consultant’s clinic, half an hour at a time. New bookings land here the moment they’re made.</p>
+          </header>
+          <div class="clinic-pick" data-clinic-pick role="radiogroup" aria-label="Consultant"></div>
+          <div class="clinic">
+            <header class="clinic__head">
+              <h3 class="clinic__title" data-clinic-title></h3>
+              <p class="clinic__day mono" data-clinic-day></p>
+            </header>
+            <ol class="clinic__rows" data-clinic-rows></ol>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- One request in full: the details, and the steps that ran on their own. -->
+    <div class="detail" data-detail hidden role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="detail__panel" data-detail-panel>
+        <button type="button" class="round detail__close" data-detail-close aria-label="Close">✕</button>
+        <div data-detail-body></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/owner.js"></script>
+  </body>
+</html>

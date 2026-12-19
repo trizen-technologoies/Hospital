@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Centres of excellence | Ellery Hospital</title>
+    <meta name="description" content="A centre of excellence at Ellery, a fictional private hospital in Marylebone, London, created as a concept by Trizen Technologies." />
+    <meta name="theme-color" content="#13233a" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body class="centre-page">
+    <a class="skip" href="#about">Skip to the centre</a>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 48 48">
+        <path d="M24 4c5 0 8 4 8 9s-3 9-8 11c-5-2-8-6-8-11s3-9 8-9Z" />
+        <path d="M44 24c0 5-4 8-9 8s-9-3-11-8c2-5 6-8 11-8s9 3 9 8Z" />
+        <path d="M24 44c-5 0-8-4-8-9s3-9 8-11c5 2 8 6 8 11s-3 9-8 9Z" />
+        <path d="M4 24c0-5 4-8 9-8s9 3 11 8c-2 5-6 8-11 8s-9-3-9-8Z" />
+      </symbol>
+    </svg>
+
+    <header class="nav" data-nav>
+      <a class="nav__logo" href="index.html" aria-label="Ellery Hospital, the home page">
+        <svg class="nav__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark" /></svg>
+        <span class="nav__word">Ellery</span>
+        <span class="nav__sub mono">Private hospital · Marylebone</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html#centres">Centres</a>
+        <a href="index.html#consultants">Consultants</a>
+        <a href="index.html#stay">Your stay</a>
+        <a href="index.html#prices">Prices</a>
+        <a href="index.html#visit">Visit</a>
+      </nav>
+      <div class="nav__end">
+        <p class="nav__status mono" data-nav-status></p>
+        <a class="button button--light nav__book" href="index.html?book=" data-book-link data-magnetic><span>Book a consultation</span></a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sheet" data-menu-toggle>
+          <span class="visually-hidden">Open the menu</span><i></i><i></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" data-sheet hidden>
+      <nav class="sheet__links" aria-label="Pages">
+        <a href="index.html"><span class="mono">01</span>Home</a>
+        <a href="index.html#centres"><span class="mono">02</span>Centres</a>
+        <a href="index.html#consultants"><span class="mono">03</span>Consultants</a>
+        <a href="index.html#prices"><span class="mono">04</span>Prices</a>
+        <a href="index.html#visit"><span class="mono">05</span>Visit</a>
+      </nav>
+      <p class="sheet__foot mono">40 Linden Place, London W1G<br /><a href="tel:+442079460310">020 7946 0310</a> · 24 hours</p>
+    </div>
+
+    <main id="main">
+      <!-- The centre's photo, full screen, with its name over it. -->
+      <section class="centre-hero" data-centre-hero aria-labelledby="centre-title">
+        <div class="centre-hero__media"><img data-centre-photo alt="" width="1536" height="1024" fetchpriority="high" /></div>
+        <div class="centre-hero__content">
+          <nav class="centre-hero__crumbs mono" aria-label="Breadcrumb">
+            <a href="index.html">Ellery</a><span aria-hidden="true">/</span><a href="index.html#centres">Centres</a><span aria-hidden="true">/</span><span data-centre-crumb aria-current="page"></span>
+          </nav>
+          <p class="centre-hero__kicker mono" data-centre-kicker></p>
+          <h1 class="centre-hero__title" id="centre-title" data-centre-title></h1>
+          <p class="centre-hero__line" data-centre-line></p>
+          <div class="centre-hero__actions">
+            <a class="button button--light" data-book-link href="index.html" data-magnetic><span data-book-label>Book a consultation</span></a>
+            <a class="link link--light" href="tel:+442079460310">Or call 020 7946 0310</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="centre-body" data-centre-body>
+        <!-- About the centre -->
+        <section class="section centre-about" id="about" aria-labelledby="about-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no" data-centre-no></span><span data-centre-folio></span><span class="folio__count">Centre of excellence</span></p>
+          </header>
+          <h2 class="visually-hidden" id="about-title">About the centre</h2>
+          <div class="centre-about__grid">
+            <p class="centre-about__intro" data-centre-intro data-fade></p>
+            <dl class="centre-facts" data-centre-facts data-fade></dl>
+          </div>
+        </section>
+
+        <!-- What we treat -->
+        <section class="section centre-care" aria-labelledby="care-title">
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">01</span><span>What we treat</span></p>
+              <h2 class="title" id="care-title" data-rise>Conditions,<br /><em>tests &amp; treatments.</em></h2>
+            </div>
+            <p class="deck" data-fade>No referral needed. If you’re not sure this is the right centre, book anyway: your consultant will make sure you see the right person.</p>
+          </header>
+          <div class="care-lists">
+            <div>
+              <p class="label">Conditions</p>
+              <ul class="care-list" data-centre-conditions></ul>
+            </div>
+            <div>
+              <p class="label">Tests and treatments</p>
+              <ul class="care-list" data-centre-treatments></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- The lead consultant -->
+        <section class="section centre-lead" aria-labelledby="lead-title">
+          <div class="lead" data-centre-lead></div>
+        </section>
+
+        <!-- Fixed prices for this centre -->
+        <section class="section centre-prices" aria-labelledby="centre-prices-title" data-centre-prices-section>
+          <header class="head head--split">
+            <div>
+              <p class="folio" data-fade><span class="folio__no">02</span><span>Fixed prices</span></p>
+              <h2 class="title" id="centre-prices-title" data-rise>One price,<br /><em>agreed first.</em></h2>
+            </div>
+            <p class="deck" data-fade>Paying yourself? Each package covers your consultant, your stay and your aftercare. Insured? We check your cover for you before anything goes ahead.</p>
+          </header>
+          <div class="packages" data-centre-packages></div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section centre-steps" aria-labelledby="steps-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">03</span><span>How it works</span></p>
+            <h2 class="title" id="steps-title" data-rise>Three steps<br /><em>to a plan.</em></h2>
+          </header>
+          <ol class="steps">
+            <li data-fade>
+              <span class="steps__no mono">01</span>
+              <h3>Book in two minutes</h3>
+              <p>Online or by phone, day or night. No GP referral needed, and insured patients don’t need to call their insurer first: we do it.</p>
+            </li>
+            <li data-fade>
+              <span class="steps__no mono">02</span>
+              <h3>Seen within 48 hours</h3>
+              <p>In person on Linden Place or by video call. Most tests happen on the same day, so you leave with answers.</p>
+            </li>
+            <li data-fade>
+              <span class="steps__no mono">03</span>
+              <h3>A plan and a price</h3>
+              <p>Your consultant explains the options. If you need treatment, you get a written plan and, if you’re paying, one fixed price.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- The other centres -->
+        <section class="section centre-others" aria-labelledby="others-title">
+          <header class="head">
+            <p class="folio" data-fade><span class="folio__no">04</span><span>Our other centres</span></p>
+            <h2 class="visually-hidden" id="others-title">Our other centres</h2>
+          </header>
+          <div class="others" data-centre-others></div>
+        </section>
+
+        <!-- Book -->
+        <section class="centre-cta" aria-labelledby="cta-title">
+          <p class="label" data-fade>Ready when you are</p>
+          <h2 class="title" id="cta-title" data-rise data-centre-cta></h2>
+          <div class="centre-cta__actions" data-fade>
+            <a class="button button--navy" data-book-link href="index.html" data-magnetic><span data-book-label>Book a consultation</span></a>
+            <a class="link" href="tel:+442079460310">Or call 020 7946 0310, 24 hours a day</a>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__top">
+            <p class="footer__line">Care,<br /><em>unhurried.</em></p>
+            <nav class="footer__links" aria-label="Footer">
+              <div>
+                <p class="label">Centres</p>
+                <a href="centre.html?c=heart">Heart</a>
+                <a href="centre.html?c=neuro">Brain &amp; spine</a>
+                <a href="centre.html?c=cancer">Cancer care</a>
+                <a href="centre.html?c=ortho">Bones &amp; joints</a>
+                <a href="centre.html?c=maternity">Mother &amp; baby</a>
+                <a href="centre.html?c=critical">Critical care &amp; transplant</a>
+              </div>
+              <div>
+                <p class="label">Ellery</p>
+                <a href="index.html#consultants">Consultants</a>
+                <a href="index.html#stay">Your stay</a>
+                <a href="index.html#prices">Prices</a>
+                <a href="index.html?book=">Book a consultation</a>
+              </div>
+              <div>
+                <p class="label">Visit</p>
+                <span>40 Linden Place</span>
+                <span>Marylebone, London W1G</span>
+                <a href="tel:+442079460310">020 7946 0310</a>
+                <span>Urgent care 8am – 10pm daily</span>
+              </div>
+              <div>
+                <p class="label">Trizen</p>
+                <a href="https://trizentechnologies.com" target="_blank" rel="noopener">Built by Trizen</a>
+                <a href="https://www.trizentechnologies.com/contact" target="_blank" rel="noopener">Contact</a>
+                <a href="owner.html">Patient services side</a>
+              </div>
+            </nav>
+          </div>
+          <p class="footer__word" data-footer-word aria-hidden="true">Ellery</p>
+          <div class="footer__bottom mono">
+            <span>&copy; 2026 Ellery Hospital</span>
+            <span>A fictional hospital, created as a concept by Trizen Technologies. In an emergency, call 999.</span>
+            <a href="index.html">Back to the home page</a>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <div class="cursor" data-cursor-ring aria-hidden="true"><span></span></div>
+
+    <script type="module" src="/src/centre.js"></script>
+  </body>
+</html>
