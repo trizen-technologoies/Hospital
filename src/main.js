@@ -9,7 +9,7 @@ import './styles/site.css';
 import { fromKey } from './data/diary.js';
 import { centreById, consultantById } from './data/hospital.js';
 import { Hero } from './hero/hero.js';
-import { ScrollTrigger, fitText, fontsReady, gsap, lockScroll, startSmoothScroll } from './lib/motion.js';
+import { ScrollTrigger, fontsReady, gsap, lockScroll, startSmoothScroll } from './lib/motion.js';
 import { initBooking } from './sections/booking.js';
 import { initCentres } from './sections/centres.js';
 import { initConsultants } from './sections/consultants.js';
@@ -22,14 +22,6 @@ import { Intro } from './ui/intro.js';
 import { initNav } from './ui/nav.js';
 import { personalisation, personalise } from './ui/personalise.js';
 import { initReveals } from './ui/reveals.js';
-
-/** The giant name in the footer fills the page's width exactly. */
-function initFooter() {
-  const word = document.querySelector('[data-footer-word]');
-  const fit = () => fitText(word, word.parentElement.clientWidth - parseFloat(getComputedStyle(word.parentElement).paddingLeft) * 2);
-  fit();
-  addEventListener('resize', fit);
-}
 
 /**
  * A centre page's "Book" links arrive as ?book=heart or ?book=osei, or with a particular time as
@@ -69,7 +61,6 @@ async function start() {
   const hero = new Hero(document.querySelector('[data-hero]'));
   await Promise.all([intro.until(() => hero.ready()), fontsReady()]);
 
-  initFooter();
   initNav();
   initJourney(document.querySelector('#stay'));
   initReveals();

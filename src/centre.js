@@ -9,7 +9,7 @@ import './styles/centre.css';
 
 import { CENTRES, centreById, consultantById, money, packageById, packagesFor, still } from './data/hospital.js';
 import { dayKey, nextFree, relativeDay } from './data/diary.js';
-import { ScrollTrigger, SplitText, fitText, fontsReady, gsap, reducedMotion, startSmoothScroll } from './lib/motion.js';
+import { ScrollTrigger, SplitText, fontsReady, gsap, reducedMotion, startSmoothScroll } from './lib/motion.js';
 import { initCursor } from './ui/cursor.js';
 import { initNav } from './ui/nav.js';
 import { personalisation, personalise } from './ui/personalise.js';
@@ -110,14 +110,6 @@ function draw() {
   document.querySelectorAll('[data-book-label]').forEach((label) => (label.textContent = `Book with ${lead.short}`));
 }
 
-/** The giant name in the footer fills the page's width exactly. */
-function initFooter() {
-  const word = $('[data-footer-word]');
-  const fit = () => fitText(word, word.parentElement.clientWidth - parseFloat(getComputedStyle(word.parentElement).paddingLeft) * 2);
-  fit();
-  addEventListener('resize', fit);
-}
-
 /** The photo settles from a slight zoom and the name rises, then the photo drifts as the page scrolls. */
 function enterHero() {
   const hero = $('[data-centre-hero]');
@@ -140,7 +132,6 @@ async function start() {
   startSmoothScroll();
   await fontsReady();
   initNav({ solidFrom: '[data-centre-body]' });
-  initFooter();
   initReveals();
   initCursor();
   enterHero();

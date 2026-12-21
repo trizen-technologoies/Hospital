@@ -2537,18 +2537,50 @@ html:not(.js) .nav {
   color: var(--on-dark);
 }
 
+/* The sign-off: the mark and the name, centred and large, about half the page's width rather than
+   filling it, with a quiet line beneath. */
+.footer__sign {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: clamp(72px, 9vw, 140px);
+  padding-bottom: clamp(30px, 3.4vw, 48px);
+  text-align: center;
+}
+
 .footer__word {
-  /* Its own width is the word's, so fitText (main.js) can size it to the page. */
-  width: max-content;
-  margin: clamp(40px, 6vw, 90px) 0 0;
+  display: flex;
+  align-items: center;
+  gap: 0.2em;
   font-family: var(--serif);
-  font-weight: 300;
-  font-variation-settings: 'SOFT' 100, 'opsz' 144;
-  /* Room below the line for the y's tail. */
-  line-height: 1.04;
-  letter-spacing: -0.04em;
+  font-size: clamp(84px, 16vw, 300px);
+  font-weight: 320;
+  font-variation-settings: 'SOFT' 100, 'WONK' 0, 'opsz' 144;
+  /* Room below the line for the y's tail, so it never reaches the rule beneath. */
+  line-height: 1.22;
+  letter-spacing: -0.025em;
   white-space: nowrap;
-  color: rgba(247, 244, 238, 0.92);
+  /* Solid, so where two letters touch they don't show through each other. */
+  color: #ebe7de;
+}
+
+.footer__word svg {
+  flex: none;
+  width: 0.36em;
+  height: 0.36em;
+  margin-top: 0.06em;
+  fill: var(--sage);
+}
+
+.footer__tag {
+  font-family: var(--serif);
+  font-size: clamp(18px, 1.5vw, 23px);
+  font-style: italic;
+  font-weight: 340;
+  font-variation-settings: 'SOFT' 100, 'opsz' 36;
+  line-height: 1.4;
+  color: var(--on-dark-muted);
 }
 
 .footer__bottom {
