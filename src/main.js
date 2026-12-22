@@ -17,7 +17,7 @@ import { initJourney } from './sections/journey.js';
 import { initLive } from './sections/live.js';
 import { initPrices } from './sections/prices.js';
 import { initVisit } from './sections/visit.js';
-import { initCursor } from './ui/cursor.js';
+import { initMagnetic } from './ui/magnetic.js';
 import { Intro } from './ui/intro.js';
 import { initNav } from './ui/nav.js';
 import { personalisation, personalise } from './ui/personalise.js';
@@ -64,7 +64,7 @@ async function start() {
   initNav();
   initJourney(document.querySelector('#stay'));
   initReveals();
-  initCursor();
+  initMagnetic(document);
   await intro.hide();
   gsap.to('[data-nav]', { autoAlpha: 1, duration: 1.2 });
   hero.start();

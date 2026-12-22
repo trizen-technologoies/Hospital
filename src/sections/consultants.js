@@ -44,7 +44,7 @@ export function initConsultants(root, { onBook }) {
     const slot = nextFree(consultant.id);
     return `
       <article class="doc" data-doc="${consultant.id}" data-fade>
-        <button type="button" class="doc__photo" data-profile="${consultant.id}" data-cursor="Profile" aria-label="${consultant.name}’s profile">
+        <button type="button" class="doc__photo" data-profile="${consultant.id}" aria-label="${consultant.name}’s profile">
           <span class="doc__frame" data-reveal-media><img src="${still(consultant.photo, true)}" alt="${consultant.name}, ${consultant.role.toLowerCase()}" width="560" height="840" loading="lazy" /></span>
         </button>
         <p class="doc__centre label">${centre.name}</p>

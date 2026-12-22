@@ -1,7 +1,7 @@
 import { CENTRES, HOSPITAL, centreById, consultantById, consultantsFor, face, money } from '../data/hospital.js';
 import { calendarFile, dayKey, describe, nextDays, saveBooking, shortDay, times } from '../data/diary.js';
 import { gsap, reducedMotion, scrollToTarget, wait } from '../lib/motion.js';
-import { initMagnetic } from '../ui/cursor.js';
+import { initMagnetic } from '../ui/magnetic.js';
 
 const STEPS = 4;
 const PHONE = /^(?:\+?44\s?|0)7\d{3}\s?\d{3}\s?\d{3}$|^(?:\+?44\s?|0)\d{2,4}\s?\d{3,4}\s?\d{3,4}$/;

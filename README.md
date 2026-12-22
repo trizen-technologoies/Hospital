@@ -89,7 +89,7 @@ The map is a real street map from [OpenFreeMap](https://openfreemap.org), built 
 | `src/data/time.js` | The time in London, and what's open |
 | `src/hero/` | The opening |
 | `src/sections/` | The live board, centres, consultants, your stay, prices, booking, visit and map |
-| `src/ui/` | The loader, the bar along the top, the pointer ring, the scroll entrances, personalising |
+| `src/ui/` | The loader, the bar along the top, the scroll entrances, personalising |
 | `src/centre.js` | The centre pages |
 | `src/owner/` | The patient services side: the made-up requests and the dashboard |
 | `media/images/` | The photos, exactly as they came from ChatGPT |

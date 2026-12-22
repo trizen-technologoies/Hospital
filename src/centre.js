@@ -10,7 +10,7 @@ import './styles/centre.css';
 import { CENTRES, centreById, consultantById, money, packageById, packagesFor, still } from './data/hospital.js';
 import { dayKey, nextFree, relativeDay } from './data/diary.js';
 import { ScrollTrigger, SplitText, fontsReady, gsap, reducedMotion, startSmoothScroll } from './lib/motion.js';
-import { initCursor } from './ui/cursor.js';
+import { initMagnetic } from './ui/magnetic.js';
 import { initNav } from './ui/nav.js';
 import { personalisation, personalise } from './ui/personalise.js';
 import { initReveals } from './ui/reveals.js';
@@ -97,7 +97,7 @@ function draw() {
   $('[data-centre-others]').innerHTML = CENTRES.filter((other) => other !== centre)
     .map(
       (other) => `
-      <a class="other" href="centre.html?c=${other.id}" data-fade data-cursor="Open">
+      <a class="other" href="centre.html?c=${other.id}" data-fade>
         <span class="other__media"><img src="${still(other.photo, true)}" alt="" width="900" height="600" loading="lazy" /></span>
         <span class="other__name">${escape(other.name)}</span>
         <span class="other__kicker">${escape(other.kicker)}</span>
@@ -133,7 +133,7 @@ async function start() {
   await fontsReady();
   initNav({ solidFrom: '[data-centre-body]' });
   initReveals();
-  initCursor();
+  initMagnetic(document);
   enterHero();
   ScrollTrigger.refresh();
 }

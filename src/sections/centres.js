@@ -17,7 +17,7 @@ export function initCentres(root) {
     const slot = nextFree(lead.id);
     return `
       <li class="centre-row" data-row="${centre.id}" data-fade>
-        <a href="centre.html?c=${centre.id}" data-cursor="Open">
+        <a href="centre.html?c=${centre.id}">
           <span class="centre-row__no mono">${String(index + 1).padStart(2, '0')}</span>
           <span class="centre-row__body">
             <span class="centre-row__name">${centre.name}</span>
